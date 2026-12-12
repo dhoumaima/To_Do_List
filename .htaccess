@@ -1,0 +1,6 @@
+# Apache : interdit l'accès direct aux dossiers internes
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(app|config|database)(/|$) - [F,L]
+</IfModule>
